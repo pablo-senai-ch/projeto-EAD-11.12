@@ -1,0 +1,14 @@
+C:\Users\Usuario\Documents\trabalho EAD 11.12\bin\Debug\net8.0\trabalho EAD 11.12.exe
+C:\Users\Usuario\Documents\trabalho EAD 11.12\bin\Debug\net8.0\trabalho EAD 11.12.deps.json
+C:\Users\Usuario\Documents\trabalho EAD 11.12\bin\Debug\net8.0\trabalho EAD 11.12.runtimeconfig.json
+C:\Users\Usuario\Documents\trabalho EAD 11.12\bin\Debug\net8.0\trabalho EAD 11.12.dll
+C:\Users\Usuario\Documents\trabalho EAD 11.12\bin\Debug\net8.0\trabalho EAD 11.12.pdb
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.AssemblyInfo.cs
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.dll
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\refint\trabalho EAD 11.12.dll
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.pdb
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\trabalho EAD 11.12.genruntimeconfig.cache
+C:\Users\Usuario\Documents\trabalho EAD 11.12\obj\Debug\net8.0\ref\trabalho EAD 11.12.dll
